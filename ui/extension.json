@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.cookies",
+  "pages": [
+    {
+      "id": "hosts",
+      "title": "Cookies",
+      "route": "/ext/org.fleet.cookies/hosts"
+    }
+  ],
+  "actions": [
+    {
+      "id": "clear-cookies",
+      "label": "Clear all cookies",
+      "target": "global",
+      "danger": true
+    }
+  ],
+  "panels": [
+    {
+      "id": "cookies-settings",
+      "title": "Cookies",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "cookies-hosts",
+      "title": "Cookie hosts",
+      "fields": [
+        {
+          "name": "hostsText",
+          "label": "Hosts",
+          "kind": "textarea",
+          "required": true,
+          "help": "One host per line: example.com|uid=1; pass=secret",
+          "rows": 10
+        }
+      ],
+      "loadMethod": "ext.cookies.getHosts",
+      "submitMethod": "ext.cookies.saveHosts",
+      "description": "Adjust Cookie hosts — essentials first, extras under More options."
+    }
+  ]
+}

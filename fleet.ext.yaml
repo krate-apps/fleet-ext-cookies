@@ -1,0 +1,18 @@
+schema: 1
+id: org.fleet.cookies
+name: Cookies
+description: Shared per-host cookies for extension HTTP requests.
+version: 1.0.0
+api: ">=1.0.0 <2.0.0"
+engines:
+  - rtorrent
+capabilities:
+  - cookies.read
+  - cookies.write
+frontend:
+  type: declarative
+  entry: ui/extension.json
+backend:
+  type: process
+  executable: bin/cookies-worker
+  protocol: jsonrpc-2
