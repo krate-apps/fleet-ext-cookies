@@ -1,0 +1,9 @@
+{
+  "actions.clear-cookies.label": "Clear tous cookies",
+  "forms.cookies-hosts.description": "Adjust Cookie hosts — essentials first, extras under Plus d’options.",
+  "forms.cookies-hosts.fields.hostsText.help": "Un hôte par ligne : example.com|uid=1; pass=secret",
+  "forms.cookies-hosts.fields.hostsText.label": "Hôtes",
+  "forms.cookies-hosts.title": "Hôtes de cookies",
+  "pages.hosts.title": "Cookies",
+  "panels.cookies-settings.title": "Cookies"
+}

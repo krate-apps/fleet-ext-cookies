@@ -1,17 +1,17 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.cookies",
   "pages": [
     {
       "id": "hosts",
-      "title": "Cookies",
+      "title": "pages.hosts.title",
       "route": "/ext/org.fleet.cookies/hosts"
     }
   ],
   "actions": [
     {
       "id": "clear-cookies",
-      "label": "Clear all cookies",
+      "label": "actions.clear-cookies.label",
       "target": "global",
       "danger": true
     }
@@ -19,27 +19,27 @@
   "panels": [
     {
       "id": "cookies-settings",
-      "title": "Cookies",
+      "title": "panels.cookies-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "cookies-hosts",
-      "title": "Cookie hosts",
+      "title": "forms.cookies-hosts.title",
       "fields": [
         {
           "name": "hostsText",
-          "label": "Hosts",
+          "label": "forms.cookies-hosts.fields.hostsText.label",
           "kind": "textarea",
           "required": true,
-          "help": "One host per line: example.com|uid=1; pass=secret",
+          "help": "forms.cookies-hosts.fields.hostsText.help",
           "rows": 10
         }
       ],
       "loadMethod": "ext.cookies.getHosts",
       "submitMethod": "ext.cookies.saveHosts",
-      "description": "Adjust Cookie hosts — essentials first, extras under More options."
+      "description": "forms.cookies-hosts.description"
     }
   ]
 }
